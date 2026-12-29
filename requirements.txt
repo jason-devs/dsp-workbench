@@ -1,0 +1,8 @@
+# NOTE for arrays, numerical operations, signal generation
+numpy
+# NOTE FFT analysis, filter design, signal-processing reference calculations
+scipy
+# NOTE waveforms, frequency responses, spectra
+matplotlib
+# NOTE interactive development environment
+jupyterlab
